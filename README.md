@@ -2,10 +2,9 @@
 
 > Turn ideas into action.
 
-TaskFlow is an AI-powered Kanban and project management
-application designed to help individuals and small teams
-organize work, track progress, and turn requirements into
-actionable tasks.
+TaskFlow is a full-stack Kanban and project management
+application designed to help individuals and teams organize
+tasks, manage projects, and track progress efficiently.
 
 ## Project Status
 
@@ -22,8 +21,6 @@ initialized in a single Git repository.
 - Task creation, editing, and assignment
 - Drag-and-drop task management
 - Task priorities and due dates
-- AI-powered task generation
-- Editable AI proposals with human approval
 - Automated testing and CI/CD
 
 ## Technology Stack
@@ -57,9 +54,8 @@ Planned additions:
 - PostgreSQL
 - Flyway
 
-### Planned AI and Infrastructure
+### Planned Infrastructure
 
-- Spring AI
 - Docker
 - Docker Compose
 - GitHub Actions
@@ -67,12 +63,9 @@ Planned additions:
 
 ## Architecture
 
-TaskFlow follows a modular monolith architecture
-with a React frontend and a Spring Boot REST API.
-
 The backend will be organized by business feature,
-including authentication, workspaces, boards,
-tasks, and AI integration.
+including authentication, workspace management,
+boards, and task management.
 
 ## Repository Structure
 

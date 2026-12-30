@@ -12,7 +12,7 @@
 	<artifactId>taskflow-backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>TaskFlow</name>
-	<description>Backend API for TaskFlow AI-powered Kanban application</description>
+	<description>Backend API for TaskFlow Kanban and project management application</description>	
 	<url/>
 	<licenses>
 		<license/>
